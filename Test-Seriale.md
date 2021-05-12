@@ -69,4 +69,4 @@
 
 </table>
 
-![](docs/images/Chapter1/git1.PNG)
+![](docs/images/Chapter1/copertura.PNG)
