@@ -16,6 +16,22 @@
   <td width: 75%;>creazione seriale per il gruppo sanguigno Ap </td>
   <td width: 25%;>positivo</td>
  </tr>
+<tr>
+  <td width: 75%;>creazione seriale per il gruppo sanguigno Ap </td>
+  <td width: 25%;>positivo</td>
+ </tr>
+<tr>
+  <td width: 75%;>creazione seriale per il gruppo sanguigno Ap </td>
+  <td width: 25%;>positivo</td>
+ </tr>
+<tr>
+  <td width: 75%;>creazione seriale per il gruppo sanguigno Ap </td>
+  <td width: 25%;>positivo</td>
+ </tr>
+<tr>
+  <td width: 75%;>creazione seriale per il gruppo sanguigno Ap </td>
+  <td width: 25%;>positivo</td>
+ </tr>
 
 
 
