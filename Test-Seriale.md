@@ -1,7 +1,7 @@
 <table>
 
  <tr>
-  <center> <td colspan="2"> <b>   approccio black box    </b> </td> </center> 
+  <center> <td colspan="2"> <b>   Approccio black box    </b> </td> </center> 
  </tr>
 
  <tr>
@@ -46,7 +46,7 @@
 <table>
 
  <tr>
-  <center> <td colspan="2"> <b>   approccio white box    </b> </td> </center> 
+  <center> <td colspan="2"> <b>   Approccio white box    </b> </td> </center> 
  </tr>
 
  <tr>
@@ -69,15 +69,24 @@
 
 </table>
 
-* ### copertura ottenuta
+* ### Copertura ottenuta
 
 <img src="https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/copertura.PNG" width="1000"/>
 
-* ###  esito test
+* ###  Esito test
 
 <img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/Risultato.PNG"/>
 
 * ### immagini eclipse
-<img src= ""/>
 
-<img src= ""/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git1.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/Git2.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git3.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git4.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git5.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git6.PNG"/>
