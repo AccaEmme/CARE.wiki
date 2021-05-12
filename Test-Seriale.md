@@ -62,7 +62,7 @@
   <td width: 25%;>positivo</td>
  </tr>
 <tr>
-  <td width: 75%;>Porto il sistema nello stato in cui localsettings.xml non è ancora presente, quindi testo la creazione del file  </td>
+  <td width: 75%;>Porto il sistema nello stato in cui localsettings.xml non è ancora presente, quindi testo la creazione del file "il file.xml originale non viene modificato" </td>
   <td width: 25%;>positivo</td>
  </tr>
 
