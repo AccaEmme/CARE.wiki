@@ -69,4 +69,15 @@
 
 </table>
 
-![](docs/images/Chapter1/copertura.PNG)
+* ### copertura ottenuta
+
+<img src="https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/copertura.PNG" width="1000"/>
+
+* ###  esito test
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/Risultato.PNG"/>
+
+* ### immagini eclipse
+<img src= ""/>
+
+<img src= ""/>
