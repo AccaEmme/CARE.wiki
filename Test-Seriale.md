@@ -58,7 +58,7 @@
   <td width: 25%;>positivo</td>
  </tr>
 <tr>
-  <td width: 75%;>Provo la creazione serialecon un input che non corrisponde ad alcun gruppo sanguigno mi aspetto una IllegalArgumentException </td>
+  <td width: 75%;>Provo la creazione seriale con un input che non corrisponde ad alcun gruppo sanguigno mi aspetto una IllegalArgumentException </td>
   <td width: 25%;>positivo</td>
  </tr>
 <tr>
@@ -71,22 +71,24 @@
 
 * ### Copertura ottenuta
 
-<img src="https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/copertura.PNG" width="1000"/>
+<img src="https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/copertura.PNG"/>
 
 * ###  Esito test
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/Risultato.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/Risultato.PNG"/>
 
 * ### immagini eclipse
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git1.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/git1.PNG"/>
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/Git2.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/Git2.PNG"/>
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git3.PNG"/>
+* ### copertura
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git4.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/git3.PNG"/>
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git5.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/git4.PNG"/>
 
-<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter1/git6.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/git5.PNG"/>
+
+<img src= "https://github.com/AccaEmme/CARE/blob/main/docs/images/Chapter6/git6.PNG"/>
