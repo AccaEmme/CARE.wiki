@@ -71,11 +71,11 @@
 
 * ### Copertura ottenuta
 
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage.PNG"/>
+<img src="https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/copertura.PNG"/>
 
 * ###  Esito test
 
-<img src= "https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestEsito.PNG"/>
+<img src= "https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/Risultato.PNG"/>
 
 * ### immagini eclipse
 
@@ -85,42 +85,10 @@
 
 * ### copertura
 
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage2.PNG"/>
+<img src="https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/git3.PNG"/>
 
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage3.PNG"/>
+<img src="https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/git4.PNG"/>
 
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage4.PNG"/>
+<img src="https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/git5.PNG"/>
 
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage5.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage6.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage7.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage8.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage9.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage10.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage11.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage12.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage13.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage14.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage15.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage16.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage17.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage18.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage19.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage20.PNG"/>
-
-<img src="https://github.com/AccaEmme/CARE/raw/main/docs/Capitolo7/Images/7.0.2-BloodBagTestCoverage21.PNG"/>
+<img src="https://github.com/AccaEmme/CARE/raw/main/docs/images/Chapter6/git6.PNG"/>
