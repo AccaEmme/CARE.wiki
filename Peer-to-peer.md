@@ -21,4 +21,26 @@ Un'HTTP request non è altro che un modo per comunicare con il codice java, che 
 
 ---
 
-Per poter effettuare una richiesta ad un nodo remoto, non serve altro essere a conoscenza del seriale della sacca che si vuole richiedere. Tutto ciò che si deve fare è effettuare una HTTP request specificando il seriale della sacca ed il nodo dal quale si vuole richiedere quest'ultima
+Per poter effettuare una richiesta ad un nodo remoto, non serve altro essere a conoscenza del seriale della sacca che si vuole richiedere. Tutto ciò che si deve fare è effettuare una HTTP request specificando il seriale della sacca ed il nodo dal quale si vuole richiedere quest'ultima:
+![remote add](https://i.imgur.com/PSmKi9o.png)
+
+Il seriale della richiesta viene specificato nel body della HTTP request: 
+
+<img src="https://i.imgur.com/OnYbJ0u.png"  width="620" height="336" />
+
+Notiamo però che nel metodo `addp2pRequestRemote` viene utilizzata la classe `P2PManager`.
+Questa classe serve per poter inviare delle HTTP Requests lato java, in modo da poter eseguire una request su un computer remoto, specificando l'indirizzo.
+
+---
+L'indirizzo viene ricavato a partire dal `nodeID`: 
+Attraverso una `Routing Table` possiamo mappare ogni `nodeID` ad un indirizzo: 
+
+<img src="https://i.imgur.com/JPkbOBA.png"  width="620" height="336" />
+
+In questo caso siamo in un contesto **locale**, ma qualora il committente lo volesse, gli indirizzi locali potrebbero essere modificati con degli indirizzi pubblici statici, per poter accedervi da una qualsiasi parte del mondo.
+
+---
+La richiesta viene quindi inviata attraverso il `P2PManager`, più precisamente attraverso il metodo:
+![sendget](https://i.imgur.com/zNBay7v.png)
+Questo metodo non fa altro che inviare, all'indirizzo specificato nel costruttore, una richiesta HTTP di tipo **GET**, che viene interpretata dal sistema CARE del nodo remoto, inviando una risposta, sotto forma di `JSON Body` o, in caso di più elementi, sotto forma di `JSON Array`.
+Nel caso l'HTTP Request dovesse non contenere un body di risposta, il metodo ritorna `NULL`.
