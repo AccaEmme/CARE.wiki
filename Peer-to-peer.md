@@ -51,11 +51,16 @@ Così facendo viene quindi inviata una richiesta al nodo remoto, che potrà esse
 ### Accettare una richiesta
 Per poter accettare una richiesta il meccanismo lato software è molto simile:
 la richiesta viene accettata tramite una HTTP Request locale:
-![accept](https://i.imgur.com/LEN41fe.png)
 come prima cosa, viene ricercata all'interno del database locale la richiesta avente il seriale richiesto.
-![controlli](https://i.imgur.com/ueQQj9h.png)
+![accept](https://i.imgur.com/LEN41fe.png)
 Successivamente, vengono effettuati dei controlli preliminari sulla richiesta.
-![azioni](https://i.imgur.com/WZpzcL9.png)
+![controlli](https://i.imgur.com/ueQQj9h.png)
 Se tutti i controlli hanno successo, avvengono in ordine le seguenti operazioni:
 
--
+- Lo stato della richiesta (`locale`) viene aggiornato con `Transfered`.
+- Viene inviata lato java una HTTP Request in locale, con lo scopo di ricevere la sacca di sangue avente il dato seriale.
+- Questa sacca viene trasformata in un `Body` di tipo `JSON`, che viene utilizzato per eseguire una HTTP Request remota sul computer richiedente.
+- La richiesta remota eseguita è una semplice richiesta di `ADD`, dove la sacca passata come `HTTP Body` viene aggiunta al database remoto.
+- L'HTTP Request è l'ultima operazione eseguita, e se eseguita correttamente, ritorna un `Body` contenente le specifiche della sacca inviata.
+ 
+![azioni](https://i.imgur.com/WZpzcL9.png)
