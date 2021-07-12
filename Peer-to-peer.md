@@ -44,3 +44,18 @@ La richiesta viene quindi inviata attraverso il `P2PManager`, più precisamente 
 ![sendget](https://i.imgur.com/zNBay7v.png)
 Questo metodo non fa altro che inviare, all'indirizzo specificato nel costruttore, una richiesta HTTP di tipo **GET**, che viene interpretata dal sistema CARE del nodo remoto, inviando una risposta, sotto forma di `JSON Body` o, in caso di più elementi, sotto forma di `JSON Array`.
 Nel caso l'HTTP Request dovesse non contenere un body di risposta, il metodo ritorna `NULL`.
+
+Così facendo viene quindi inviata una richiesta al nodo remoto, che potrà essere accettata o rifiutata.
+
+---
+### Accettare una richiesta
+Per poter accettare una richiesta il meccanismo lato software è molto simile:
+la richiesta viene accettata tramite una HTTP Request locale:
+![accept](https://i.imgur.com/LEN41fe.png)
+come prima cosa, viene ricercata all'interno del database locale la richiesta avente il seriale richiesto.
+![controlli](https://i.imgur.com/ueQQj9h.png)
+Successivamente, vengono effettuati dei controlli preliminari sulla richiesta.
+![azioni](https://i.imgur.com/WZpzcL9.png)
+Se tutti i controlli hanno successo, avvengono in ordine le seguenti operazioni:
+
+-
