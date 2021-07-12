@@ -16,3 +16,9 @@ Per comunicare col sistema ci avvaliamo delle cosiddette **HTTP Requests** :
 
 
 <img src="https://i.imgur.com/s6odugs.png"  width="596" height="336" />
+
+Un'HTTP request non è altro che un modo per comunicare con il codice java, che ci permette di "triggerare" una porzione di codice ed eseguirla. La porzione di codice riportata sopra, non fa altro che effettuare una **query SQL** al database locale, alla ricerca di tutte le richieste presenti.
+
+---
+
+Per poter effettuare una richiesta ad un nodo remoto, non serve altro essere a conoscenza del seriale della sacca che si vuole richiedere. Tutto ciò che si deve fare è effettuare una HTTP request specificando il seriale della sacca ed il nodo dal quale si vuole richiedere quest'ultima
