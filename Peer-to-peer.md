@@ -64,3 +64,9 @@ Se tutti i controlli hanno successo, avvengono in ordine le seguenti operazioni:
 - L'HTTP Request è l'ultima operazione eseguita, e se eseguita correttamente, ritorna un `Body` contenente le specifiche della sacca inviata.
  
 ![azioni](https://i.imgur.com/WZpzcL9.png)
+
+---
+Dobbiamo prestare attenzione, però, allo stato della sacca salvata nel database remoto:
+![receiving](https://i.imgur.com/7V1hpX3.png)
+In questo caso, la sacca viene segnata come `in arrivo` perché la sacca è stata effettivamente spedita, ma non è realmente ancora arrivata al nodo richiedente; quindi, qualora la si volesse usare non sarebbe possibile.
+La sacca verrà finalmente cambiata di stato nel momento in cui arriverà effettivamente al nodo richiedente, attraverso il metodo:
