@@ -24,3 +24,13 @@ Per svolgere questo compito utilizziamo una classe `Controller`:
 Questa classe utilizza un oggetto di tipo `Repository` per effettuare le varie `queries` sul database:
 ![repository](https://i.imgur.com/pbRkFlC.png)
 La classe `BloodBagRepository` non è altro che un'interfaccia, utilizzata per decidere quali metodi la classe `BloodBagController` può utilizzare.
+
+---
+Nella classe `BloodBagController` troviamo tutti i metodi utilizzati dal sistema per comunicare all'esterno:
+![filter](https://i.imgur.com/nqigjSG.png)
+Il metodo riportato permette, tramite un' HTTP Request, di trovare tutte le sacche di sangue aventi un determinato `gruppo stato`.
+
+---
+Possiamo quindi inviare un'HTTP Request (per la dimostrazione usiamo Postman) :
+![postman](https://i.imgur.com/d537Jvz.png)
+Riceveremo come risposta un `Body` contenente una lista (`Iterable<>`) di BloodBags.
