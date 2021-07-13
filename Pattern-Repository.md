@@ -5,3 +5,7 @@ Il livello di accesso ai dati in genere contiene codice e metodi **specifici** p
 
 ---
 Utilizziamo questo pattern in stretta relazione al [Pattern DAO](https://github.com/AccaEmme/CARE/wiki/Pattern-DAO), per via del fatto che abbiamo bisogno di `modulare` i metodi consentiti ad un determinato `Controller`.
+
+---
+L' **interfaccia** utilizzata per dichiarare i **metodi** utilizzati dal rispettivo **Controller** è la seguente:
+![interfaccia](https://i.imgur.com/E1wygMA.png)
