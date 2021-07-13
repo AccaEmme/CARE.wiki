@@ -16,3 +16,11 @@ Inoltre, anche le variabili d'istanza vengono opportunamente taggate:
 - `@Id` : la variabile rappresenta l'identificativo della tabella.
 - `@Column` : possiamo usare `unique` e `nullable` per specificare se una determinata variabile può assumere valore `NULL` o meno, oppure se la variabile deve essere `unica` (unique).
 
+---
+La classe DAO permette quindi di **modellare** un'entità. 
+Abbiamo però anche il bisogno di gestire, aggiornare ed aggiungere al database elementi del tipo voluto.
+Per svolgere questo compito utilizziamo una classe `Controller`:
+![controller](https://i.imgur.com/3xlVV6r.png)
+Questa classe utilizza un oggetto di tipo `Repository` per effettuare le varie `queries` sul database:
+![repository](https://i.imgur.com/pbRkFlC.png)
+La classe `BloodBagRepository` non è altro che un'interfaccia, utilizzata per decidere quali metodi la classe `BloodBagController` può utilizzare.
