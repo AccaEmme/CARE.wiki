@@ -22,6 +22,14 @@ Grazie alla **Mappa**, con un semplice metodo possiamo fornire un `Gruppo sangui
 ---
 Ovviamente, lo stesso discorso vale anche per capire da quali `gruppi sanguigni` un determinato **gruppo** può ricevere: 
 ![can receive from](https://i.imgur.com/XtVLsOW.png)
+Utilizziamo l'Enum anche per modellare aspetti degli `Users`:
+![user roles](https://i.imgur.com/wLNwSPC.png)
+
+- Per modellare i **Ruoli** degli users.
+
+![user states](https://i.imgur.com/sAJWEcU.png)
+
+- Per modellare gli **Stati** degli users.
 
 ---
 
