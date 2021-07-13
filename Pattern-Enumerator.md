@@ -24,3 +24,9 @@ Ovviamente, lo stesso discorso vale anche per capire da quali `gruppi sanguigni`
 ![can receive from](https://i.imgur.com/XtVLsOW.png)
 
 ---
+
+### Quando l'Enum non basta
+Avevamo iniziato ad implementare un altro esempio di classe Enum, molto simile alla precedente:
+![enum routing](https://i.imgur.com/QzdgjZq.png)
+Questa classe doveva essere utilizzata per la definizione di una routing table, in modo da poter comunicare in modo remoto con gli altri nodi, ma abbiamo preferito un approccio più dinamico tramite un file **XML** :
+![routing table](https://i.imgur.com/JPkbOBA.png)
